@@ -1,0 +1,16 @@
+package com.example.fitivo.navigation
+
+const val ROUTE_SPLASH = "splash"
+const val ROUTE_ONBOARDING = "onboard"
+const val ROUTE_LOGIN = "login"
+const val ROUTE_REGISTRATION = "registration"
+const val ROUTE_HOME = "home"
+const val ROUTE_AI_CHAT = "ai_chat"
+const val ROUTE_WORKOUTS = "workouts"
+const val ROUTE_PROFILE = "profile"
+const val ROUTE_EDIT_PROFILE = "edit_profile"
+const val ROUTE_GOALS = "goals"
+const val ROUTE_NOTIFICATIONS = "notifications"
+const val ROUTE_SETTINGS = "settings"
+const val ROUTE_SUBSCRIPTION = "subscription"
+const val ROUTE_WORKOUT_TIMER = "workout_timer"

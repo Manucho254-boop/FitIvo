@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "974044379407",
+    "project_id": "fitivo-860ff",
+    "storage_bucket": "fitivo-860ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974044379407:android:d8014c2dae58da159ea67a",
+        "android_client_info": {
+          "package_name": "com.example.fitivo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd9OoC0n8LIyZvdwtvlybm6utCz3S5ESU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
